@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Box, Camera, CircleHelp, Expand, Focus, Info, Move, Rotate3D, RotateCcw, Settings2, SlidersHorizontal, Volume2, ZoomIn } from 'lucide-react'
+import { Box, CircleHelp, Expand, Focus, Info, Move, Rotate3D, RotateCcw, Settings2, SlidersHorizontal, Volume2, ZoomIn } from 'lucide-react'
 import Scene from './Scene'
 
 type Mode = 'orbit' | 'zoom' | 'pan'

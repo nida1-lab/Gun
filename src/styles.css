@@ -65,3 +65,11 @@ h1{font-size:clamp(21px,4vw,28px);letter-spacing:-.055em;margin:0;font-weight:70
 .slider-control output{font:9px 'DM Mono',monospace;color:#dce7f3}
 .slider-control input[type=range]{width:100%;height:4px;margin:3px 0;accent-color:#b8c9dc;cursor:pointer;touch-action:pan-y}
 @media(max-width:420px){.slider-grid{gap:10px}.slider-control>span{font-size:8px}.slider-control output{font-size:8px}.model-select{padding:8px 24px 8px 8px;font-size:9px}}
+
+.parts-panel{width:100%;margin:0 auto 4px;padding:13px 14px;border:1px solid #ffffff16;border-radius:15px;background:linear-gradient(145deg,#171e27dd,#10151ddd)}
+.parts-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}.parts-heading .eyebrow{margin:0}.parts-count{font:8px 'DM Mono',monospace;letter-spacing:.1em;color:#738293}
+.parts-list{display:flex;gap:7px;overflow-x:auto;padding:1px 1px 10px;scrollbar-width:thin;scrollbar-color:#475363 transparent}
+.part-chip{flex:0 0 auto;border:1px solid #ffffff18;border-radius:9px;background:#ffffff06;color:#9eacbb;padding:8px 11px;font-size:10px;cursor:pointer}
+.part-chip.selected{background:#b8c9dc20;border-color:#9eb4cc77;color:#edf4fb}
+.parts-panel .slider-grid{grid-template-columns:repeat(2,minmax(0,1fr));margin:5px 1px 1px;gap:16px}
+@media(max-width:420px){.parts-panel{padding:11px 10px}.part-chip{font-size:9px;padding:8px 9px}.parts-panel .slider-grid{gap:10px}}

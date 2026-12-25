@@ -54,3 +54,14 @@ h1{font-size:clamp(21px,4vw,28px);letter-spacing:-.055em;margin:0;font-weight:70
 @media(min-width:760px){.app-shell{padding-left:32px;padding-right:32px}.workspace{padding-top:10px}.model-heading{padding-top:30px}.control-dock{padding:15px 19px}.camera-controls{grid-template-columns:repeat(4,minmax(90px,1fr));max-width:470px}.tool-controls{position:absolute;right:max(calc((100vw - 850px)/2 + 20px),52px);margin-top:-57px;width:300px}.dock-divider{margin-bottom:9px}}
 @media(max-width:420px){.app-shell{padding-left:13px;padding-right:13px}.topbar{height:60px}.model-heading{padding-top:20px}.viewport{height:43vh;min-height:260px;border-radius:15px}.control-dock{padding:11px 9px calc(11px + env(safe-area-inset-bottom));border-radius:15px}.camera-controls{gap:5px}.control-button{min-height:51px}.control-button span,.tool-button span{font-size:8px}.tool-controls{gap:1px}.tool-button{gap:5px}.dock-label span+span{font-size:8px}.model-tag{font-size:8px;padding:6px 7px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
+
+.model-select-wrap{display:block}
+.model-select{appearance:none;background:#151c25;border:1px solid #ffffff24;border-radius:9px;color:#dce5ef;padding:9px 30px 9px 11px;font:10px 'DM Mono',monospace;letter-spacing:.04em;cursor:pointer}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.slider-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin:0 2px 14px}
+.slider-control{display:flex;flex-direction:column;gap:9px;min-width:0}
+.slider-control>span{display:flex;align-items:center;justify-content:space-between;gap:6px;color:#aab7c5;font-size:9px}
+.slider-control b{font-weight:600}
+.slider-control output{font:9px 'DM Mono',monospace;color:#dce7f3}
+.slider-control input[type=range]{width:100%;height:4px;margin:3px 0;accent-color:#b8c9dc;cursor:pointer;touch-action:pan-y}
+@media(max-width:420px){.slider-grid{gap:10px}.slider-control>span{font-size:8px}.slider-control output{font-size:8px}.model-select{padding:8px 24px 8px 8px;font-size:9px}}
